@@ -1,0 +1,80 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+.Spotlight-V100
+.Trashes
+
+# Logs
+logs/
+*.log
+*.log.*
+*.out
+*.pid
+*.seed
+*.pid.lock
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Dependencies
+node_modules/
+bower_components/
+
+# Build outputs
+/dist/
+/build/
+/out/
+/lib/
+.esbuild/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+storybook-static/
+
+# Caches
+.cache/
+.parcel-cache/
+.turbo/
+.vercel/
+.cypress/
+playwright-report/
+
+# TypeScript
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+pip-wheel-metadata/
+
+# Virtual environments
+.env
+.env.*
+.venv/
+venv/
+env/
+.envrc
+
+# Editors/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+
+# Misc
+coverage/
+tmp/
+.temp/
